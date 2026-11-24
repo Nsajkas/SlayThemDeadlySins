@@ -25,7 +25,7 @@ public class CyberneticImplant() : SlayThemDeadlySinsRelic
     {
         return !(runState.GetPlayer(LocalContext.NetId.Value).Character is Defect);
     }
-
+        
     public override async Task BeforeSideTurnStart(
         PlayerChoiceContext choiceContext,
         CombatSide side,
