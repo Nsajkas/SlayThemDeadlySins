@@ -14,7 +14,7 @@ using SlayThemDeadlySins.SlayThemDeadlySinsCode.Relics;
 namespace SlayThemDeadlySins.SlayThemDeadlySinsCode.Relics.Ckitten;
 
 [Pool(typeof(SharedRelicPool))]
-public class Fishbone() : SlayThemDeadlySinsRelic
+public class Fishbone() : SlayThemDeadlySinsAncientRelic
 {
     public override RelicRarity Rarity =>
         RelicRarity.Ancient;

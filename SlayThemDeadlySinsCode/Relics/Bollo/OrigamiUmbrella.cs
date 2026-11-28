@@ -20,7 +20,7 @@ using SlayThemDeadlySins.SlayThemDeadlySinsCode.Relics;
 namespace SlayThemDeadlySins.SlayThemDeadlySinsCode.Relics;
 
 [Pool(typeof(SharedRelicPool))]
-public class OrigamiUmbrella() : SlayThemDeadlySinsRelic
+public class OrigamiUmbrella() : SlayThemDeadlySinsAncientRelic
 {
     //TODO: test on the beta branch. LordsParasol code has changed, and this might need to be remodelled after that.
     public override RelicRarity Rarity =>

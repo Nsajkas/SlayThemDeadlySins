@@ -12,7 +12,7 @@ using SlayThemDeadlySins.SlayThemDeadlySinsCode.Relics;
 namespace SlayThemDeadlySins.SlayThemDeadlySinsCode.Relics.Ckitten;
 
 [Pool(typeof(SharedRelicPool))]
-public class StormOfClaws() : SlayThemDeadlySinsRelic
+public class StormOfClaws() : SlayThemDeadlySinsAncientRelic
 {
     public override RelicRarity Rarity =>
         RelicRarity.Ancient;
