@@ -37,9 +37,7 @@ public class FrozenRelics
             
             LocString icyLoc = new LocString("relics", "SLAYTHEMDEADLYSINS-ICY_PREFIX.title");
             icyLoc.Add("Title", locString);
-            MainFile.Logger.Info("CustomLoc added");
             __result = icyLoc;
-            MainFile.Logger.Info("CustomLoc result set");
             return false;
         }
         return true;
@@ -54,11 +52,8 @@ public class FrozenRelicAttribute
 }
 
 [Pool(typeof(SharedRelicPool))]
-public class FrozenDagger() : SlayThemDeadlySinsRelic
+public class FrozenDagger() : SlayThemDeadlySinsAncientRelic
 {
-    public override RelicRarity Rarity =>
-        RelicRarity.Ancient;
-    
     private bool _isActivating = false;
     private int _accumulatedDamage = 0;
 

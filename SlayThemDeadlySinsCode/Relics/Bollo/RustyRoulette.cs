@@ -8,7 +8,7 @@ using SlayThemDeadlySins.SlayThemDeadlySinsCode.Relics;
 namespace SlayThemDeadlySins.SlayThemDeadlySinsCode.Relics;
 
 [Pool(typeof(SharedRelicPool))]
-public class RustyRoulette() : SlayThemDeadlySinsRelic
+public class RustyRoulette() : SlayThemDeadlySinsAncientRelic
 {
     public override RelicRarity Rarity =>
         RelicRarity.Ancient; //Bollo

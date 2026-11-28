@@ -17,7 +17,7 @@ namespace SlayThemDeadlySins.SlayThemDeadlySinsCode.Relics.Ckitten;
 
 
 [Pool(typeof(SharedRelicPool))]
-public class CatEars() : SlayThemDeadlySinsRelic
+public class CatEars() : SlayThemDeadlySinsAncientRelic
 {
     public override RelicRarity Rarity =>
         RelicRarity.Ancient;

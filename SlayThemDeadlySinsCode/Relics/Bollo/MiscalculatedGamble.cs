@@ -15,7 +15,7 @@ using SlayThemDeadlySins.SlayThemDeadlySinsCode.Relics;
 namespace SlayThemDeadlySins.SlayThemDeadlySins.images.relics;
 
 [Pool(typeof(SharedRelicPool))]
-public class MiscalculatedGamble() : SlayThemDeadlySinsRelic
+public class MiscalculatedGamble() : SlayThemDeadlySinsAncientRelic
 {
     public override RelicRarity Rarity =>
         RelicRarity.Ancient; //Bollo 

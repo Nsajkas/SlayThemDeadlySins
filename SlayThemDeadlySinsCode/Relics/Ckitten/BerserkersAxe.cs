@@ -8,7 +8,7 @@ using SlayThemDeadlySins.SlayThemDeadlySinsCode.Relics;
 namespace SlayThemDeadlySins.SlayThemDeadlySinsCode.Relics.Ckitten;
 
 [Pool(typeof(SharedRelicPool))]
-public class BerserkersAxe() : SlayThemDeadlySinsRelic
+public class BerserkersAxe() : SlayThemDeadlySinsAncientRelic
 {
     public override RelicRarity Rarity =>
         RelicRarity.Ancient;
