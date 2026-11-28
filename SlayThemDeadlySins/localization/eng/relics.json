@@ -92,6 +92,7 @@
   "SLAYTHEMDEADLYSINS-FROZEN_DAGGER.description": "#Gain [blue]{Relics}[/blue] *Icy *Relic *Rewards. Whenever you accumulate [blue]{Threshold}[/blue] *Damage in Combat, your leftmost *Icy *Relic is removed.",
   "SLAYTHEMDEADLYSINS-FROZEN_DAGGER.flavor": "[red]TBD flavor[/red]",
   "SLAYTHEMDEADLYSINS-FROZEN_DAGGER.title": "Icy Dagger",
-  "SLAYTHEMDEADLYSINS-FROZEN_DAGGER.icyRelicPrefix": "Icy"
+  
+  "SLAYTHEMDEADLYSINS-ICY_PREFIX.title": "Icy {Title}"
   
 }

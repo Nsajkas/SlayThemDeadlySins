@@ -21,8 +21,32 @@ using MegaCrit.Sts2.Core.Runs;
 using MegaCrit.Sts2.Core.Saves.Runs;
 using MegaCrit.Sts2.Core.ValueProps;
 using SlayThemDeadlySins.SlayThemDeadlySinsCode.Relics;
+using Logger = Godot.Logger;
 
 namespace SlayThemDeadlySins.SlayThemDeadlySinsCode.Relics.Ckitten;
+
+[HarmonyPatch(typeof(RelicModel), nameof(RelicModel.Title),  MethodType.Getter)]
+public class FrozenRelics
+{
+    [HarmonyPrefix]
+    public static bool Prefix(RelicModel __instance, ref LocString __result)
+    {
+        if (FrozenRelicAttribute.FrozenRelic.Get(__instance))
+        {
+            LocString locString = new LocString("relics", __instance.Id.Entry + ".title");
+            
+            LocString icyLoc = new LocString("relics", "SLAYTHEMDEADLYSINS-ICY_PREFIX.title");
+            icyLoc.Add("Title", locString);
+            MainFile.Logger.Info("CustomLoc added");
+            __result = icyLoc;
+            MainFile.Logger.Info("CustomLoc result set");
+            return false;
+        }
+        return true;
+    }
+}
+
+//TODO: find a way to also update material/shader at runtime for Frozen/Icy relics
 
 public class FrozenRelicAttribute
 {
