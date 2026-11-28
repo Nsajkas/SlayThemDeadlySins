@@ -62,6 +62,7 @@
     </ItemGroup>
 
     <ItemGroup>
+        <Folder Include="SlayThemDeadlySins\images\enchantments\" />
         <Folder Include="SlayThemDeadlySins\images\powers\big\"/>
     </ItemGroup>
 
