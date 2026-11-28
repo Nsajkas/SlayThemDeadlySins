@@ -4,6 +4,7 @@ using BaseLib.Utils;
 using Godot;
 using MegaCrit.Sts2.Core.Models;
 using SlayThemDeadlySins.SlayThemDeadlySinsCode.Relics.Ckitten;
+using SlayThemDeadlySins.SlayThemDeadlySinsCode.Utils;
 
 namespace SlayThemDeadlySins.SlayThemDeadlySinsCode.Ancients;
 
@@ -20,6 +21,6 @@ public class Ckitten : CustomAncientModel
     
     public override bool IsValidForAct(ActModel act)
     {
-        return act.ActNumber() == 2 || act.ActNumber() == 3;
+        return (act.ActNumber() == 2 || act.ActNumber() == 3) && STDSConfigs.Ckitten;
     }
 }
