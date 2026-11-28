@@ -11,6 +11,7 @@ using MegaCrit.Sts2.Core.Models.Cards;
 using SlayThemDeadlySins.SlayThemDeadlySins.images.relics;
 using SlayThemDeadlySins.SlayThemDeadlySinsCode.Relics;
 using SlayThemDeadlySins.SlayThemDeadlySinsCode.Relics.Bollo;
+using SlayThemDeadlySins.SlayThemDeadlySinsCode.Utils;
 
 namespace SlayThemDeadlySins.SlayThemDeadlySinsCode.Ancients;
 
@@ -31,6 +32,6 @@ public class Bollo : CustomAncientModel
 
     public override bool IsValidForAct(ActModel act)
     {
-        return act.ActNumber() == 2;
+        return act.ActNumber() == 2 && STDSConfigs.Bollo;
     }
 }
