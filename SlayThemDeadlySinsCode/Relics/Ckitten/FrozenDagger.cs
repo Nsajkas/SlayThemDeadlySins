@@ -59,6 +59,7 @@ public class FrozenDagger() : SlayThemDeadlySinsAncientRelic
 
     public override bool ShowCounter => !IsUsedUp;
     public override bool IsUsedUp => !HasAnyRemaining(Owner);
+    public override bool HasUponPickupEffect => true;
 
     public override int DisplayAmount
     {
