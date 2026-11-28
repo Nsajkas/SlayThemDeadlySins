@@ -97,6 +97,10 @@
 
   "SLAYTHEMDEADLYSINS-BRASS_KNUCKLES.description": "#*Attacks deal extra damage equal to their [E] cost.",
   "SLAYTHEMDEADLYSINS-BRASS_KNUCKLES.flavor": "[red]TBD flavor[/red]",
-  "SLAYTHEMDEADLYSINS-BRASS_KNUCKLES.title": "Brass Knuckles"
+  "SLAYTHEMDEADLYSINS-BRASS_KNUCKLES.title": "Brass Knuckles",
+
+  "SLAYTHEMDEADLYSINS-APOCALYPTIC_VISAGE.description": "#Whenever you apply *Doom, *Scry [blue]{Scry}[/blue]",
+  "SLAYTHEMDEADLYSINS-APOCALYPTIC_VISAGE.flavor": "[red]TBD flavor[/red]",
+  "SLAYTHEMDEADLYSINS-APOCALYPTIC_VISAGE.title": "Apocalyptic Visage"
   
 }
