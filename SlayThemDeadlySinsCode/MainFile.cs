@@ -1,7 +1,9 @@
 using System.Reflection;
+using BaseLib.Config;
 using Godot;
 using HarmonyLib;
 using MegaCrit.Sts2.Core.Modding;
+using SlayThemDeadlySins.SlayThemDeadlySinsCode.Utils;
 
 namespace SlayThemDeadlySins.SlayThemDeadlySinsCode;
 
@@ -23,7 +25,7 @@ public partial class MainFile : Node
         //Godot.Bridge.ScriptManagerBridge.LookupScriptsInAssembly(assembly);
 
         Harmony harmony = new(ModId);
-
+        ModConfigRegistry.Register(ModId, new STDSConfigs());
         harmony.PatchAll(assembly);
     }
 }
