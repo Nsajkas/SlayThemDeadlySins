@@ -15,5 +15,9 @@
   "SLAYTHEMDEADLYSINS-KARATE_CHOP.title": "Karate Chop",
 
   "SLAYTHEMDEADLYSINS-AURA_STRIKE.description": "Deal {Damage:diff()} damage.\nEvery time you evoke an [gold]Orb[/gold], increase Damage dealt by {Increase:diff()}.",
-  "SLAYTHEMDEADLYSINS-AURA_STRIKE.title": "Aura Strike"
+  "SLAYTHEMDEADLYSINS-AURA_STRIKE.title": "Aura Strike",
+
+
+  "SLAYTHEMDEADLYSINS-BACKSWING.description": "#Deal {Damage:diff()} damage.\nApply 1 *Vulnerable.\nPlay the most expensive attack in your draw pile against the same target.",
+  "SLAYTHEMDEADLYSINS-BACKSWING.title": "Backswing"
 }

@@ -14,9 +14,7 @@ using SlayThemDeadlySins.SlayThemDeadlySinsCode.Cards;
 namespace SlayThemDeadlySins.SlayThemDeadlySinsCode.Cards;
 
 [Pool(typeof(DefectCardPool))]
-public class AuraStrike() : SlayThemDeadlySinsCard(0,
-    CardType.Attack, CardRarity.Token,
-    TargetType.AnyEnemy)
+public class AuraStrike() : SlayThemDeadlySinsCard(0, CardType.Attack, CardRarity.Token, TargetType.AnyEnemy)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(3m, ValueProp.Move), new IntVar("Increase", 4m)];
     protected override HashSet<CardTag> CanonicalTags => [CardTag.Strike];
@@ -59,7 +57,7 @@ public class AuraStrike() : SlayThemDeadlySinsCard(0,
     protected override void OnUpgrade()
     {
         DynamicVars.Damage.UpgradeValueBy(1);
-        DynamicVars["DamageIncrease"].UpgradeValueBy(1);
+        DynamicVars["Increase"].UpgradeValueBy(1);
     }
 
     private void BuffFromOrbEvoked(decimal extraDamage)
