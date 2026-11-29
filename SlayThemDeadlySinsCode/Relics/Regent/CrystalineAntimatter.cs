@@ -42,25 +42,5 @@ public class CrystalineAntimatter() : SlayThemDeadlySinsRelic
         if(card.Pile == null || card.Pile.Type != PileType.Hand)
             return;
         
-        
-        if (card.Pool == Owner.Character.CardPool)
-        {
-            if (_affectedCards.Contains(card))
-                return;
-                
-            _affectedCards.Add(card);
-            if (card.DynamicVars.ContainsKey("Energy") && card.CanonicalStarCost != -1)
-            {
-               
-                int tempEnergyCost = card.DynamicVars.Energy.IntValue;
-                int tempStarCost = card.BaseStarCost;
-                
-                card.EnergyCost.SetThisCombat(tempStarCost);
-                card.SetStarCostThisCombat(tempEnergyCost);
-                
-                MainFile.Logger.LogMessage(LogLevel.Info, LogType.Actions,"CrystalineAntimatter: swap nominally triggered", 0);
-            }
-            
-        }
     }
 }
