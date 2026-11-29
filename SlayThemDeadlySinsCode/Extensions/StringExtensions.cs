@@ -75,6 +75,6 @@ public static class StringExtensions
         if (ResourceLoader.Exists(path)) return path;
         
         MainFile.Logger.Info("Could not find enchantment image path: " + path);
-        return Path.Join(MainFile.ResPath, "images", "enchantments", "big", "enchantment.png");
+        return Path.Join(MainFile.ResPath, "images", "enchantments",  "enchantment.png");
     }
 }
