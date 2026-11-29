@@ -29,6 +29,8 @@ public class OverridenMaxUpgradeLevel
 
 public class Searing : SlayThemDeadlySinsEnchantment
 {
+    public override bool ShowAmount => false;
+    
     public override bool CanEnchant(CardModel card)
     {
         return base.CanEnchant(card) && card.Type == CardType.Attack;
