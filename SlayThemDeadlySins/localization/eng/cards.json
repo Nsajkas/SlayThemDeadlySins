@@ -11,6 +11,9 @@
   "SLAYTHEMDEADLYSINS-HAIRBALL.description": "Lose a third of your current HP.\nDeal damage to all enemies equal to a third of your Max HP",
   "SLAYTHEMDEADLYSINS-HAIRBALL.title": "Hairball",
 
-  "SLAYTHEMDEADLYSINS-KARATE_CHOP.description": "Deal {Damage:diff()} damage.\nAffected by [gold]Dexterity[/gold]",
-  "SLAYTHEMDEADLYSINS-KARATE_CHOP.title": "Karate Chop"
+  "SLAYTHEMDEADLYSINS-KARATE_CHOP.description": "Deal {Damage:diff()} damage.\nAffected by [gold]Dexterity[/gold].",
+  "SLAYTHEMDEADLYSINS-KARATE_CHOP.title": "Karate Chop",
+
+  "SLAYTHEMDEADLYSINS-AURA_STRIKE.description": "Deal {Damage:diff()} damage.\nEvery time you evoke an [gold]Orb[/gold], increase Damage dealt by {Increase:diff()}.",
+  "SLAYTHEMDEADLYSINS-AURA_STRIKE.title": "Aura Strike"
 }
