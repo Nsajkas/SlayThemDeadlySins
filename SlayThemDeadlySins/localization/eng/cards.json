@@ -9,5 +9,8 @@
   "SLAYTHEMDEADLYSINS-PAPER_DEFEND.title": "PaperDefend",
   
   "SLAYTHEMDEADLYSINS-HAIRBALL.description": "Lose a third of your current HP.\nDeal damage to all enemies equal to a third of your Max HP",
-  "SLAYTHEMDEADLYSINS-HAIRBALL.title": "Hairball"
+  "SLAYTHEMDEADLYSINS-HAIRBALL.title": "Hairball",
+
+  "SLAYTHEMDEADLYSINS-KARATE_CHOP.description": "Deal {Damage:diff()} damage.\nAffected by [gold]Dexterity[/gold]",
+  "SLAYTHEMDEADLYSINS-KARATE_CHOP.title": "Karate Chop"
 }
