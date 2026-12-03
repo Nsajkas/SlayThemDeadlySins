@@ -105,6 +105,11 @@
 
   "SLAYTHEMDEADLYSINS-RED_HOT_BLACKSMITH_TONGS.description": "#Upon pickup, *Enchant up to [blue]{Cards}[/blue] *Attacks with [purple]Searing[/purple]",
   "SLAYTHEMDEADLYSINS-RED_HOT_BLACKSMITH_TONGS.flavor": "[red]TBD flavor[/red]",
-  "SLAYTHEMDEADLYSINS-RED_HOT_BLACKSMITH_TONGS.title": "Red Hot Blacksmith Tongs"
+  "SLAYTHEMDEADLYSINS-RED_HOT_BLACKSMITH_TONGS.title": "Red Hot Blacksmith Tongs",
+
+  "SLAYTHEMDEADLYSINS-VIOLENT_TECHNIQUE.description": "#Upon pickup, gain a unique *Attack for your *Character: {AttackModel.StringValue:cond:{AttackModel}|bugged out, apparently}",
+  "SLAYTHEMDEADLYSINS-VIOLENT_TECHNIQUE.eventDescription": "#Upon pickup, gain a unique *Attack for your *Character. Your *Attack is {AttackModel.StringValue:cond:{AttackModel}|bugged out, apparently}.",
+  "SLAYTHEMDEADLYSINS-VIOLENT_TECHNIQUE.flavor": "[red]TBD flavor[/red]",
+  "SLAYTHEMDEADLYSINS-VIOLENT_TECHNIQUE.title": "Violent Technique"
   
 }

@@ -12,7 +12,7 @@ using SlayThemDeadlySins.SlayThemDeadlySinsCode.Cards;
 namespace SlayThemDeadlySins.SlayThemDeadlySinsCode.Cards;
 
 [Pool(typeof(IroncladCardPool))]
-public class Backswing() : SlayThemDeadlySinsCard(2, CardType.Attack, CardRarity.Token, TargetType.AnyEnemy)
+public class Backswing() : SlayThemDeadlySinsCard(3, CardType.Attack, CardRarity.Event, TargetType.AnyEnemy)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(10, ValueProp.Move)];
 
@@ -28,14 +28,14 @@ public class Backswing() : SlayThemDeadlySinsCard(2, CardType.Attack, CardRarity
             .Execute(choiceContext);
 
         PowerCmd.Apply<VulnerablePower>(choiceContext, play.Target, 1m, Owner.Creature, this);
-        
-        List<CardModel> orderedAttacks = CardPile.GetCards(Owner, PileType.Draw).Where((CardModel c) => c.Type == CardType.Attack)
-            .OrderByDescending((CardModel c) => c.DynamicVars.Energy).ToList();
-        if (orderedAttacks.Count > 0)
-        {
-            await CardCmd.AutoPlay(choiceContext, orderedAttacks.FirstOrDefault(), play.Target, AutoPlayType.Default);
-        }
 
+        List<CardModel> attacksInHand = CardPile.GetCards(Owner, PileType.Hand).Where((CardModel c) => c.Type == CardType.Attack).ToList();
+
+        foreach (CardModel card in attacksInHand)
+        {
+            await CardCmd.AutoPlay(choiceContext, card, play.Target);
+            await Cmd.Wait(0.1f);
+        }
 
     }
 

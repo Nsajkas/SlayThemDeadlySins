@@ -1,3 +1,5 @@
 {
-
+  "SLAYTHEMDEADLYSINS-LEAKING_STARLIGHT.description": "#Gain {singleStarIcon} whenever you deal unblocked attack damage to this enemy, gain {singleStarIcon}.",
+  "SLAYTHEMDEADLYSINS-LEAKING_STARLIGHT.smartDescription": "Gain {Amount:starIcons()} whenever you deal unblocked attack damage to this enemy.",
+  "SLAYTHEMDEADLYSINS-LEAKING_STARLIGHT.title": "Leaking Starlight"
 }

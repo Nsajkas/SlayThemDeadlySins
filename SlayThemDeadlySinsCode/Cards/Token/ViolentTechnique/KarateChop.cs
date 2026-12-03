@@ -11,11 +11,12 @@ using MegaCrit.Sts2.Core.Models.CardPools;
 using MegaCrit.Sts2.Core.Models.Powers;
 using MegaCrit.Sts2.Core.ValueProps;
 using SlayThemDeadlySins.SlayThemDeadlySinsCode.Cards;
+using SlayThemDeadlySins.SlayThemDeadlySinsCode.Powers.Regent;
 
 namespace SlayThemDeadlySins.SlayThemDeadlySinsCode.Cards;
 
 [Pool(typeof(SilentCardPool))]
-public class KarateChop() : SlayThemDeadlySinsCard(1, CardType.Attack, CardRarity.Token, TargetType.AnyEnemy)
+public class KarateChop() : SlayThemDeadlySinsCard(0, CardType.Attack, CardRarity.Event, TargetType.AnyEnemy)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(9, ValueProp.Move)];
 
