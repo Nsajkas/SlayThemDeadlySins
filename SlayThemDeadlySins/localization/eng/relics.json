@@ -25,7 +25,7 @@
   "SLAYTHEMDEADLYSINS-IRON_TSUNAMI.title": "Iron Tsunami",
   "SLAYTHEMDEADLYSINS-IRON_TSUNAMI.selectionScreenPrompt": "Select [blue]{Count:plural:a|{Count}}[/blue] {Count:plural:card|cards} to transform into [gold]IronWaveveveve[/gold].",
   
-  "SLAYTHEMDEADLYSINS-MISCALCULATED_GAMBLE.description": "Whenever you add a card to your [gold]Deck[/gold] it has a [blue]1[/blue] in [blue]{Chance}[/blue] chance to [gold]Transform[/gold] into [gold]Calculated Gamble[/gold] with [purple]Purge[/purple]",
+  "SLAYTHEMDEADLYSINS-MISCALCULATED_GAMBLE.description": "#Every *Card *Reward has a 1 in [blue]{Chance}[/blue] chance to be [gold]Calculated Gamble[/gold] with [purple]Purge[/purple]",
   "SLAYTHEMDEADLYSINS-MISCALCULATED_GAMBLE.flavor": "[red]TBD flavor[/red]",
   "SLAYTHEMDEADLYSINS-MISCALCULATED_GAMBLE.title": "Miscalculated Gamble",
   
@@ -110,6 +110,9 @@
   "SLAYTHEMDEADLYSINS-VIOLENT_TECHNIQUE.description": "#Upon pickup, gain a unique *Attack for your *Character: {AttackModel.StringValue:cond:{AttackModel}|bugged out, apparently}",
   "SLAYTHEMDEADLYSINS-VIOLENT_TECHNIQUE.eventDescription": "#Upon pickup, gain a unique *Attack for your *Character. Your *Attack is {AttackModel.StringValue:cond:{AttackModel}|bugged out, apparently}.",
   "SLAYTHEMDEADLYSINS-VIOLENT_TECHNIQUE.flavor": "[red]TBD flavor[/red]",
-  "SLAYTHEMDEADLYSINS-VIOLENT_TECHNIQUE.title": "Violent Technique"
-  
+  "SLAYTHEMDEADLYSINS-VIOLENT_TECHNIQUE.title": "Violent Technique",
+
+  "SLAYTHEMDEADLYSINS-PETRIFIED_FRAUD.description": "#All *Potion rewards are *Foul *Potion",
+  "SLAYTHEMDEADLYSINS-PETRIFIED_FRAUD.flavor": "[red]TBD flavor[/red]",
+  "SLAYTHEMDEADLYSINS-PETRIFIED_FRAUD.title": "Petrified Fraud"
 }
