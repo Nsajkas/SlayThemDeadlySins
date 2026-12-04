@@ -112,7 +112,7 @@
   "SLAYTHEMDEADLYSINS-VIOLENT_TECHNIQUE.flavor": "[red]TBD flavor[/red]",
   "SLAYTHEMDEADLYSINS-VIOLENT_TECHNIQUE.title": "Violent Technique",
 
-  "SLAYTHEMDEADLYSINS-PETRIFIED_FRAUD.description": "#All *Potion rewards are *Foul *Potion",
-  "SLAYTHEMDEADLYSINS-PETRIFIED_FRAUD.flavor": "[red]TBD flavor[/red]",
-  "SLAYTHEMDEADLYSINS-PETRIFIED_FRAUD.title": "Petrified Fraud"
+  "SLAYTHEMDEADLYSINS-FOUL.description": "#All *Potion rewards are *Foul *Potion",
+  "SLAYTHEMDEADLYSINS-FOUL.flavor": "[red]TBD flavor[/red]",
+  "SLAYTHEMDEADLYSINS-FOUL.title": "Foul??"
 }
