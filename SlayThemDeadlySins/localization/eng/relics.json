@@ -126,5 +126,9 @@
 
   "SLAYTHEMDEADLYSINS-FIGHT_NOT_FLIGHT.description": "#Whenever you take unblocked attack damage, gain {StrengthPower} *Strength, but lose {DexterityPower} *Dexterity.",
   "SLAYTHEMDEADLYSINS-FIGHT_NOT_FLIGHT.flavor": "[red]TBD flavor[/red]",
-  "SLAYTHEMDEADLYSINS-FIGHT_NOT_FLIGHT.title": "Fight, Not Flight"
+  "SLAYTHEMDEADLYSINS-FIGHT_NOT_FLIGHT.title": "Fight, Not Flight",
+  
+  "SLAYTHEMDEADLYSINS-SLIPPERY_WHEN_BLOODY.description": "#When you lose *Exactly {Treshold} HP in combat, permanently gain 1 Dexterity, then increase the HP needed to trigger by {Increase}.",
+  "SLAYTHEMDEADLYSINS-SLIPPERY_WHEN_BLOODY.flavor": "[red]TBD flavor[/red]",
+  "SLAYTHEMDEADLYSINS-SLIPPERY_WHEN_BLOODY.title": "Slippery When Bloody"
 }
