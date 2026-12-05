@@ -19,7 +19,8 @@ public class Bollo : CustomAncientModel
 {
     protected override OptionPools MakeOptionPools => new(
         MakePool(AncientOption<MiscalculatedGamble>(),
-                            AncientOption<DealersChoice>()),
+                            AncientOption<DealersChoice>(),
+                            AncientOption<SlotMachine>()),
         MakePool(AncientOption<OrigamiUmbrella>(),
             AncientOption<BlankCheque>(),
             AncientOption<TimeShare>(),

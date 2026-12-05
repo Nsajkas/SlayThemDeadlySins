@@ -114,5 +114,9 @@
 
   "SLAYTHEMDEADLYSINS-FOUL.description": "#All *Potion rewards are *Foul *Potion",
   "SLAYTHEMDEADLYSINS-FOUL.flavor": "[red]TBD flavor[/red]",
-  "SLAYTHEMDEADLYSINS-FOUL.title": "Foul??"
+  "SLAYTHEMDEADLYSINS-FOUL.title": "Foul??",
+
+  "SLAYTHEMDEADLYSINS-SLOT_MACHINE.description": "#You can now *Gamble at *Rest *Sites",
+  "SLAYTHEMDEADLYSINS-SLOT_MACHINE.flavor": "[red]TBD flavor[/red]",
+  "SLAYTHEMDEADLYSINS-SLOT_MACHINE.title": "Slot Machine"
 }
