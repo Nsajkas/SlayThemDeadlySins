@@ -122,5 +122,9 @@
 
   "SLAYTHEMDEADLYSINS-DARK_THIRST.description": "#At the start of combat, Channel 1 *Dark for every empty *Potion slot.",
   "SLAYTHEMDEADLYSINS-DARK_THIRST.flavor": "[red]TBD flavor[/red]",
-  "SLAYTHEMDEADLYSINS-DARK_THIRST.title": "Dark Thirst"
+  "SLAYTHEMDEADLYSINS-DARK_THIRST.title": "Dark Thirst",
+
+  "SLAYTHEMDEADLYSINS-FIGHT_NOT_FLIGHT.description": "#Whenever you take unblocked attack damage, gain {StrengthPower} *Strength, but lose {DexterityPower} *Dexterity.",
+  "SLAYTHEMDEADLYSINS-FIGHT_NOT_FLIGHT.flavor": "[red]TBD flavor[/red]",
+  "SLAYTHEMDEADLYSINS-FIGHT_NOT_FLIGHT.title": "Fight, Not Flight"
 }
