@@ -118,5 +118,9 @@
 
   "SLAYTHEMDEADLYSINS-SLOT_MACHINE.description": "#You can now *Gamble at *Rest *Sites",
   "SLAYTHEMDEADLYSINS-SLOT_MACHINE.flavor": "[red]TBD flavor[/red]",
-  "SLAYTHEMDEADLYSINS-SLOT_MACHINE.title": "Slot Machine"
+  "SLAYTHEMDEADLYSINS-SLOT_MACHINE.title": "Slot Machine",
+
+  "SLAYTHEMDEADLYSINS-DARK_THIRST.description": "#At the start of combat, Channel 1 *Dark for every empty *Potion slot.",
+  "SLAYTHEMDEADLYSINS-DARK_THIRST.flavor": "[red]TBD flavor[/red]",
+  "SLAYTHEMDEADLYSINS-DARK_THIRST.title": "Dark Thirst"
 }

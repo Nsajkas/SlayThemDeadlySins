@@ -81,7 +81,7 @@ public class ViolentTechnique() : SlayThemDeadlySinsAncientRelic
         {
             cardGained = ModelDb.Card<KarateChop>();
         }
-        else if (playerCharacter is Defect)
+        else if (playerCharacter is MegaCrit.Sts2.Core.Models.Characters.Defect)
         {
             cardGained = ModelDb.Card<AuraStrike>();
         }

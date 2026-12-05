@@ -23,7 +23,7 @@ public class CyberneticImplant() : SlayThemDeadlySinsRelic
 
     protected override bool IsAllowedInternal(IRunState runState)
     {
-        return !(runState.GetPlayer(LocalContext.NetId.Value).Character is Defect);
+        return !(runState.GetPlayer(LocalContext.NetId.Value).Character is MegaCrit.Sts2.Core.Models.Characters.Defect);
     }
 
     public override async Task BeforeSideTurnStart(
