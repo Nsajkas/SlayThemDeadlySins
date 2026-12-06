@@ -73,11 +73,11 @@ public class ViolentTechnique() : SlayThemDeadlySinsAncientRelic
         //only add the fool once they're on the main branch and has "official" balance
         CardModel cardGained = ModelDb.Card<ConsolationAttack>(); 
             
-        if (playerCharacter is Ironclad)
+        if (playerCharacter is MegaCrit.Sts2.Core.Models.Characters.Ironclad)
         {
             cardGained = ModelDb.Card<Backswing>();
         }
-        else if (playerCharacter is Silent)
+        else if (playerCharacter is MegaCrit.Sts2.Core.Models.Characters.Silent)
         {
             cardGained = ModelDb.Card<KarateChop>();
         }
@@ -89,7 +89,7 @@ public class ViolentTechnique() : SlayThemDeadlySinsAncientRelic
         {
             cardGained = ModelDb.Card<BoneWhip>();
         }
-        else if (playerCharacter is Regent)
+        else if (playerCharacter is MegaCrit.Sts2.Core.Models.Characters.Regent)
         {
             cardGained = ModelDb.Card<Starbeam>();
         }

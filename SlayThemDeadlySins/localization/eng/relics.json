@@ -134,5 +134,9 @@
 
   "SLAYTHEMDEADLYSINS-ROYAL_ANVIL.description": "#Every {Counts} times you *Forge, create an additional *Sovereign *Blade and add it to your hand.",
   "SLAYTHEMDEADLYSINS-ROYAL_ANVIL.flavor": "[red]TBD flavor[/red]",
-  "SLAYTHEMDEADLYSINS-ROYAL_ANVIL.title": "Royal Anvil"
+  "SLAYTHEMDEADLYSINS-ROYAL_ANVIL.title": "Royal Anvil",
+
+  "SLAYTHEMDEADLYSINS-SERATED_DAGGER.description": "#The first time you apply a debuff to an enemy, apply [blue]{VulnerablePower}[/blue] *Vulnerable to them.",
+  "SLAYTHEMDEADLYSINS-SERATED_DAGGER.flavor": "[red]TBD flavor[/red]",
+  "SLAYTHEMDEADLYSINS-SERATED_DAGGER.title": "Serrated Dagger"
 }
