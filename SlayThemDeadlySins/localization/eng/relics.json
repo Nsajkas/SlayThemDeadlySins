@@ -130,5 +130,9 @@
   
   "SLAYTHEMDEADLYSINS-SLIPPERY_WHEN_BLOODY.description": "#When you lose *Exactly {Treshold} HP in combat, permanently gain 1 Dexterity, then increase the HP needed to trigger by {Increase}.",
   "SLAYTHEMDEADLYSINS-SLIPPERY_WHEN_BLOODY.flavor": "[red]TBD flavor[/red]",
-  "SLAYTHEMDEADLYSINS-SLIPPERY_WHEN_BLOODY.title": "Slippery When Bloody"
+  "SLAYTHEMDEADLYSINS-SLIPPERY_WHEN_BLOODY.title": "Slippery When Bloody",
+
+  "SLAYTHEMDEADLYSINS-ROYAL_ANVIL.description": "#Every {Counts} times you *Forge, create an additional *Sovereign *Blade and add it to your hand.",
+  "SLAYTHEMDEADLYSINS-ROYAL_ANVIL.flavor": "[red]TBD flavor[/red]",
+  "SLAYTHEMDEADLYSINS-ROYAL_ANVIL.title": "Royal Anvil"
 }
