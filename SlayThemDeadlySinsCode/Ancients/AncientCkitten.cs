@@ -11,9 +11,17 @@ namespace SlayThemDeadlySins.SlayThemDeadlySinsCode.Ancients;
 public class Ckitten : CustomAncientModel
 {
     protected override OptionPools MakeOptionPools => new(
-        MakePool(AncientOption<BerserkersAxe>(), AncientOption<StormOfClaws>()),
-        MakePool(AncientOption<Fishbone>()),
-        MakePool(AncientOption<CatEars>(),
+        MakePool(
+            AncientOption<CatEars>(),
+            AncientOption<FightNotFlight>(),
+            AncientOption<Fishbone>()),
+        MakePool(
+            AncientOption<BerserkersAxe>(),
+            AncientOption<StormOfClaws>(),
+            AncientOption<BrassKnuckles>()),
+        MakePool(
+            AncientOption<RedHotBlacksmithTongs>(),
+            AncientOption<FrozenDagger>(),
             AncientOption<ViolentTechnique>(1, technique =>
             {
                 if (Owner != null)

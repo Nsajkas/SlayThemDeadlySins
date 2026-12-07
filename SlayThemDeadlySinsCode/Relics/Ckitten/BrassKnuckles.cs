@@ -13,7 +13,7 @@ namespace SlayThemDeadlySins.SlayThemDeadlySinsCode.Relics.Ckitten;
 public class BrassKnuckles() : SlayThemDeadlySinsRelic
 {
     public override RelicRarity Rarity =>
-        RelicRarity.Starter;
+        RelicRarity.Ancient;
 
     public override decimal ModifyDamageAdditive(Creature? target, decimal amount, ValueProp props, Creature? dealer, CardModel? cardSource,
         CardPlay? cardPlay)
