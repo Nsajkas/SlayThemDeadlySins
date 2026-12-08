@@ -1,0 +1,21 @@
+
+{
+  "SLAYTHEMDEADLYSINS.mod_title": "Slay Them Deadly Sins",
+  
+  "SLAYTHEMDEADLYSINS-OVERRIDE_ANCIENT_RARITY.title": "Override ancient relic rarity",
+  "SLAYTHEMDEADLYSINS-OVERRIDE_ANCIENT_RARITY.hover.desc": "If enabled, relics granted by Slay Them Deadly Sins ancients can appear as Common/Uncommon/Rare/Shop relics.\nThis does not prevent ancients from offering those relics.",
+  
+  "SLAYTHEMDEADLYSINS-ANCIENTS.title": "Enable Ancients",
+  "SLAYTHEMDEADLYSINS-ANCIENTS.hover.desc": "Enable/Disable individual Ancients appearing in the game",
+
+  "SLAYTHEMDEADLYSINS-INFO.title": "Slay Them Deadly Sins",
+  "SLAYTHEMDEADLYSINS-INFO.description": "Slay Them Deadly Sins Configuration",
+  
+  "SLAYTHEMDEADLYSINS-BOLLO.title": "Bollo, The Betting Bastard",
+  "SLAYTHEMDEADLYSINS-BOLLO.hover.title": "Bollo, The Betting Bastard",
+  "SLAYTHEMDEADLYSINS-BOLLO.hover.desc": "Allow Bollo to appear in your runs",
+
+  "SLAYTHEMDEADLYSINS-CKITTEN.title": "Ckitten, The Cutie of Conflict",
+  "SLAYTHEMDEADLYSINS-CKITTEN.hover.title": "Ckitten, The Cutie of Conflict",
+  "SLAYTHEMDEADLYSINS-CKITTEN.hover.desc": "Allow Ckitten to appear in your runs"
+}

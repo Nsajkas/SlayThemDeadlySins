@@ -14,7 +14,7 @@ using SlayThemDeadlySins.SlayThemDeadlySinsCode.Relics;
 namespace SlayThemDeadlySins.SlayThemDeadlySinsCode.Relics;
 
 [Pool(typeof(SharedRelicPool))]
-public class BlindBet() : SlayThemDeadlySinsRelic
+public class BlindBet() : SlayThemDeadlySinsAncientRelic
 {
     private List<CardModel> _affectedCards;
     

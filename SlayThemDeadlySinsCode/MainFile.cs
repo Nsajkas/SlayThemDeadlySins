@@ -1,7 +1,9 @@
 using System.Reflection;
+using BaseLib.Config;
 using Godot;
 using HarmonyLib;
 using MegaCrit.Sts2.Core.Modding;
+using SlayThemDeadlySins.SlayThemDeadlySinsCode.Utils;
 
 namespace SlayThemDeadlySins.SlayThemDeadlySinsCode;
 
@@ -23,7 +25,22 @@ public partial class MainFile : Node
         //Godot.Bridge.ScriptManagerBridge.LookupScriptsInAssembly(assembly);
 
         Harmony harmony = new(ModId);
-
+        ModConfigRegistry.Register(ModId, new STDSConfigs());
         harmony.PatchAll(assembly);
+    }
+
+    public static void STDSLogInfo(string msg)
+    {
+        MainFile.Logger.Info("[SlayThemDeadlySins]" + msg);
+    }
+
+    public static void STDSLogWarning(string msg)
+    {
+        MainFile.Logger.Warn("[SlayThemDeadlySins]" + msg);
+    }
+
+    public static void STDSLogError(string msg)
+    {
+        MainFile.Logger.Error("[SlayThemDeadlySins]" + msg);
     }
 }

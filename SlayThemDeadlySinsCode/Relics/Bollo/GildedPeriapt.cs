@@ -15,7 +15,7 @@ using SlayThemDeadlySins.SlayThemDeadlySinsCode.Relics;
 namespace SlayThemDeadlySins.SlayThemDeadlySinsCode.Relics;
 
 [Pool(typeof(SharedRelicPool))]
-public class GildedPeriapt() : SlayThemDeadlySinsRelic
+public class GildedPeriapt() : SlayThemDeadlySinsAncientRelic
 {
     public override RelicRarity Rarity =>
         RelicRarity.Ancient; //BOLLO

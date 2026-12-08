@@ -12,7 +12,7 @@ using SlayThemDeadlySins.SlayThemDeadlySinsCode.Relics;
 namespace SlayThemDeadlySins.SlayThemDeadlySinsCode.Relics.Bollo;
 
 [Pool(typeof(SharedRelicPool))]
-public class BlankCheque() : SlayThemDeadlySinsRelic
+public class BlankCheque() : SlayThemDeadlySinsAncientRelic
 {
     public override RelicRarity Rarity =>
         RelicRarity.Ancient;
