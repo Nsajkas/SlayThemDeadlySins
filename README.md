@@ -15,6 +15,6 @@ If you would like to contribute to the mod - I'm on the lookout for both art and
 ## Credits
 
 Right now, all the code and art has been contributed by DreadBoatman.
-Where not fully created from scratch, I've used art from either of the Slay The Spire Games, or images available in the public domain.
+Where not fully created from scratch, I've used art from either of the Slay The Spire Games.
 
 No generative AI of any sort was used in the making of this mod.
