@@ -75,7 +75,59 @@
   "SLAYTHEMDEADLYSINS-BOLLO.talk.REGENT.2-0r.ancient": "Our best bet? Not subterfuge, not the old magics - but your own delusions of grandeur trumping even The Architect's own.",
 
   "SLAYTHEMDEADLYSINS-CKITTEN.epithet": "The Cutie of Conflict",
-  "SLAYTHEMDEADLYSINS-CKITTEN.talk.ANY.0-0r.ancient": "Reusable generic greeting.",
-  "SLAYTHEMDEADLYSINS-CKITTEN.talk.firstVisitEver.0-0.ancient": "First time greeting.",
-  "SLAYTHEMDEADLYSINS-CKITTEN.title": "Ckitten"
+  "SLAYTHEMDEADLYSINS-CKITTEN.title": "Ckitten",
+  
+  "SLAYTHEMDEADLYSINS-CKITTEN.talk.firstVisitEver.0-0.ancient": "[sine]Mrreeeow.[sine]\nYou may approach the ckitty.\nYou may amuse the ckitty.\nBut please do not annoy the ckitty, otherwise you [jitter]YOU WILL [red]BLEED RIVERS OF BLOOD[/red][/jitter]",
+  
+  "SLAYTHEMDEADLYSINS-CKITTEN.talk.ANY.0-0r.ancient": "Bring toy.",
+  "SLAYTHEMDEADLYSINS-CKITTEN.talk.ANY.0-0r.next": "Nod",
+  "SLAYTHEMDEADLYSINS-CKITTEN.talk.ANY.0-1r.ancient": "Bring food.",
+  "SLAYTHEMDEADLYSINS-CKITTEN.talk.ANY.0-1r.next": "Nod",
+  "SLAYTHEMDEADLYSINS-CKITTEN.talk.ANY.0-2r.ancient": "Bring [jitter][red]THE RIPPED OUT, BLEEDING, STILL BEATING HEART OF THE ARCHITECT[/red][/jitter]",
+  "SLAYTHEMDEADLYSINS-CKITTEN.talk.ANY.1-0r.ancient": "You are the great hunting stalking scary Ckat! [jitter]HE[/jitter] is the nasty slimy coward rat!!",
+  "SLAYTHEMDEADLYSINS-CKITTEN.talk.ANY.2-0r.ancient": "Ckitten likes nice toys. Squeaky mice. Feathers on sticks. [sine]The architect's trailing entrails.[/sine]",
+  
+  "SLAYTHEMDEADLYSINS-CKITTEN.talk.DEFECT.0-0r.ancient": "Robot have big scary claws, yes?",
+  "SLAYTHEMDEADLYSINS-CKITTEN.talk.DEFECT.0-0r.next": "Confirm",
+  "SLAYTHEMDEADLYSINS-CKITTEN.talk.DEFECT.0-1r.ancient": "Ckitty also have big scary claws! Ckitty and robot friends!",
+  "SLAYTHEMDEADLYSINS-CKITTEN.talk.DEFECT.1-1r.ancient": "Why robot leave Ckitty? Where robot go?",
+  "SLAYTHEMDEADLYSINS-CKITTEN.talk.DEFECT.1-1r.next": "Reply",
+  "SLAYTHEMDEADLYSINS-CKITTEN.talk.DEFECT.1-2r.char": "[i][font_size=22]<apologetic beeps>[/font_size][/i]",
+  "SLAYTHEMDEADLYSINS-CKITTEN.talk.DEFECT.1-2r.next": "Continue",
+  "SLAYTHEMDEADLYSINS-CKITTEN.talk.DEFECT.1-3r.ancient": "THE ARCHITECT HELP? [jitter]THE ARCHITECT NEVER HELP HE ONLY EVER [b]HURT HURT HURT!!![/b][/jitter]",
+  "SLAYTHEMDEADLYSINS-CKITTEN.talk.DEFECT.2-0r.ancient": "Architect is [jitter][b]not[/b][/jitter] friend. Ckitty is friend. Ckitty does [jitter][b]not want[/b][/jitter] share friend.",
+  
+  "SLAYTHEMDEADLYSINS-CKITTEN.talk.IRONCLAD.0-0r.ancient": "Ironclad [jitter]ANGRY[/jitter]. Ironclad [jitter]ALMOST AS ANGRY[/jitter] as ckitty when she does not get milk, snacks, and [jitter]bloody revenge[/jitter] every morning.",
+  "SLAYTHEMDEADLYSINS-CKITTEN.talk.IRONCLAD.1-0r.ancient": "Architect and Vakuu play with their food, yes?",
+  "SLAYTHEMDEADLYSINS-CKITTEN.talk.IRONCLAD.1-0r.next": "Continue",
+  "SLAYTHEMDEADLYSINS-CKITTEN.talk.IRONCLAD.1-1r.char": "[i][font_size=22]The Ironclad snorts with disdan[/font_size][/i]",
+  "SLAYTHEMDEADLYSINS-CKITTEN.talk.IRONCLAD.1-1r.next": "Continue",
+  "SLAYTHEMDEADLYSINS-CKITTEN.talk.IRONCLAD.1-2r.ancient": "Here. Take one of Ckitty's toys to fight back.",
+  "SLAYTHEMDEADLYSINS-CKITTEN.talk.IRONCLAD.2-0r.ancient": "Vakuu put collar on Ironclad?",
+  "SLAYTHEMDEADLYSINS-CKITTEN.talk.IRONCLAD.2-0r.next": "Confirm",
+  "SLAYTHEMDEADLYSINS-CKITTEN.talk.IRONCLAD.2-1r.char": "[i][font_size=22]The Ironclad slowly nods[/font_size][/i]",
+  "SLAYTHEMDEADLYSINS-CKITTEN.talk.IRONCLAD.2-1r.next": "Continue",
+  "SLAYTHEMDEADLYSINS-CKITTEN.talk.IRONCLAD.2-2r.ancient": "When someone try put collar on Ckitty... that someone [red]wear their own bowels as collar instead.[/red]",
+  
+  "SLAYTHEMDEADLYSINS-CKITTEN.talk.SILENT.0-0r.ancient": "Dagger lady wear kill as trophy? Ckitty also show off when hunt good.\nDagger lady and Ckitty friends?",
+  "SLAYTHEMDEADLYSINS-CKITTEN.talk.SILENT.1-0r.ancient": "Is runt of litter? Was bullied by sisters?",
+  "SLAYTHEMDEADLYSINS-CKITTEN.talk.SILENT.1-0r.next": "Say nothing",
+  "SLAYTHEMDEADLYSINS-CKITTEN.talk.SILENT.1-1r.char": "[sine]...[/sine]",
+  "SLAYTHEMDEADLYSINS-CKITTEN.talk.SILENT.1-1r.next": "Continue",
+  "SLAYTHEMDEADLYSINS-CKITTEN.talk.SILENT.1-2r.ancient": "Ckitty was also runt of litter.\n[red]Is now only of litter.[/red]",
+  "SLAYTHEMDEADLYSINS-CKITTEN.talk.SILENT.2-0r.ancient": "Is nasty diseaseses. Do not annoy Ckitten with it",
+
+  "SLAYTHEMDEADLYSINS-CKITTEN.talk.NECROBINDER.0-0r.ancient": "YOU CAN NOT TAKE CKITTY AS FAMILIAR. CKITTY ALREADY PROMISED ANOTHER.",
+  "SLAYTHEMDEADLYSINS-CKITTEN.talk.NECROBINDER.1-0r.ancient": "Ckitten also like playing with dead things.",
+  "SLAYTHEMDEADLYSINS-CKITTEN.talk.NECROBINDER.1-0r.next": "Say nothing",
+  "SLAYTHEMDEADLYSINS-CKITTEN.talk.NECROBINDER.1-1r.char": "[sine]...[/sine]",
+  "SLAYTHEMDEADLYSINS-CKITTEN.talk.NECROBINDER.1-1r.next": "Continue",
+  "SLAYTHEMDEADLYSINS-CKITTEN.talk.NECROBINDER.1-2r.ancient": "But Ckitten usually [red]kill them herself.[/red]",
+  "SLAYTHEMDEADLYSINS-CKITTEN.talk.NECROBINDER.2-0r.ancient": "Lich called angry? Ckitten also sometimes called angry the same.",
+
+  "SLAYTHEMDEADLYSINS-CKITTEN.talk.REGENT.0-0r.ancient": "You bring Ckitten very nice chair to sit on? Very friend of you!",
+  "SLAYTHEMDEADLYSINS-CKITTEN.talk.REGENT.0-0r.next": "Deny",
+  "SLAYTHEMDEADLYSINS-CKITTEN.talk.REGENT.0-1r.char": "The Throne of Stars is not a toy for someone's barely sentient pet to claim!!",
+  "SLAYTHEMDEADLYSINS-CKITTEN.talk.REGENT.1-0r.ancient": "[jitter]The one that is rude again intrude.[/jitter]",
+  "SLAYTHEMDEADLYSINS-CKITTEN.talk.REGENT.2-0r.ancient": "Take one.\n[jitter]Just like Architect, they all just take and take and never give and always take.[/jitter]"
 }
