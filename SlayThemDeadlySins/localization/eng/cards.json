@@ -1,8 +1,31 @@
 {
   "SLAYTHEMDEADLYSINS-IRON_WAVEVEVEVE.description": "Deal {Damage:diff()} damage and gain {Block:diff()} block {HitCount} times",
   "SLAYTHEMDEADLYSINS-IRON_WAVEVEVEVE.title": "IronWaveveveve",
+  
   "SLAYTHEMDEADLYSINS-DIMINISHING_RETURNS.description": "Gain {GoldGain:diff()} gold.\nIncrease this card's cost by {Increase} permanently",
   "SLAYTHEMDEADLYSINS-DIMINISHING_RETURNS.title": "Diminishing Returns",
+  
   "SLAYTHEMDEADLYSINS-PAPER_DEFEND.description": "Gain {Block::diff()} [gold]Block[/gold]",
-  "SLAYTHEMDEADLYSINS-PAPER_DEFEND.title": "PaperDefend"
+  "SLAYTHEMDEADLYSINS-PAPER_DEFEND.title": "PaperDefend",
+  
+  "SLAYTHEMDEADLYSINS-HAIRBALL.description": "Lose a third of your current HP.\nDeal damage to all enemies equal to a third of your Max HP",
+  "SLAYTHEMDEADLYSINS-HAIRBALL.title": "Hairball",
+
+  "SLAYTHEMDEADLYSINS-KARATE_CHOP.description": "Deal {Damage:diff()} damage.\nAffected by [gold]Dexterity[/gold].",
+  "SLAYTHEMDEADLYSINS-KARATE_CHOP.title": "Karate Chop",
+
+  "SLAYTHEMDEADLYSINS-AURA_STRIKE.description": "Deal {Damage:diff()} damage.\nEvery time you evoke an [gold]Orb[/gold], increase Damage dealt by {Increase:diff()}.",
+  "SLAYTHEMDEADLYSINS-AURA_STRIKE.title": "Aura Strike",
+  
+  "SLAYTHEMDEADLYSINS-BACKSWING.description": "#Deal {Damage:diff()} damage.\nApply 1 *Vulnerable.\nPlay all *Attacks in *Hand against the same enemy.",
+  "SLAYTHEMDEADLYSINS-BACKSWING.title": "Backswing",
+  
+  "SLAYTHEMDEADLYSINS-BONE_WHIP.description": "#*Osty deals damage equal to his HP then loses {HpLoss:diff()} HP. {InCombat:\n(Hits for {CalculatedDamage:diff() damage})|}",
+  "SLAYTHEMDEADLYSINS-BONE_WHIP.title": "Bone Whip",
+
+  "SLAYTHEMDEADLYSINS-STARBEAM.description": "#Deal {Damage:diff()} damage.\nApply {LeakingStarlight:diff()} *Leaking *Starlight",
+  "SLAYTHEMDEADLYSINS-STARBEAM.title": "Starbeam",
+
+  "SLAYTHEMDEADLYSINS-CONSOLATION_ATTACK.description": "Deal {Damage:diff()} damage X times.\nNext turn, draw X cards.\n(sorry, no dedicated card for your character)",
+  "SLAYTHEMDEADLYSINS-CONSOLATION_ATTACK.title": "Consolation Prize Attack"
 }
