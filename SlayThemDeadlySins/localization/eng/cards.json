@@ -20,7 +20,7 @@
   "SLAYTHEMDEADLYSINS-BACKSWING.description": "#Deal {Damage:diff()} damage.\nApply 1 *Vulnerable.\nPlay all *Attacks in *Hand against the same enemy.",
   "SLAYTHEMDEADLYSINS-BACKSWING.title": "Backswing",
   
-  "SLAYTHEMDEADLYSINS-BONE_WHIP.description": "#*Osty deals damage equal to his HP then loses {HpLoss:diff()} HP. {InCombat:\n(Hits for {CalculatedDamage:diff() damage})|}",
+  "SLAYTHEMDEADLYSINS-BONE_WHIP.description": "#*Osty deals damage equal to his HP then loses {HpLoss:diff()} HP.\nRepeat Until Osty dies.\n {InCombat:\n(Hits for {CalculatedDamage:diff() damage})|}",
   "SLAYTHEMDEADLYSINS-BONE_WHIP.title": "Bone Whip",
 
   "SLAYTHEMDEADLYSINS-STARBEAM.description": "#Deal {Damage:diff()} damage.\nApply {LeakingStarlight:diff()} *Leaking *Starlight",

@@ -13,7 +13,7 @@ using SlayThemDeadlySins.SlayThemDeadlySinsCode.Cards;
 using SlayThemDeadlySins.SlayThemDeadlySinsCode.Powers.Regent;
 
 namespace SlayThemDeadlySins.SlayThemDeadlySinsCode.Cards;
-[Pool(typeof(SilentCardPool))]
+[Pool(typeof(RegentCardPool))]
 public class Starbeam() : SlayThemDeadlySinsCard(2, CardType.Attack, CardRarity.Event, TargetType.AnyEnemy)
 {
     protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromPower<LeakingStarlight>()];
